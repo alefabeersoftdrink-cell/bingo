@@ -1,0 +1,34 @@
+Build a complete ARIF BINGO system using Node.js, Express, Socket.IO, HTML, CSS and JavaScript.
+
+Requirements:
+- Admin Login
+- Sub Agent Login
+- Role Based Access Control (RBAC)
+- 149 Bingo Cards generated automatically
+- Card selling system
+- Currency ETB
+- Real-time game using Socket.IO
+- Auto number calling
+- Four Corners validation
+- X Pattern validation
+- One Line validation
+- Full House validation
+- Dashboard for Admin
+- Dashboard for Sub Agent
+- Live player count
+- Game history
+- Winner verification system
+- Responsive mobile design
+- Store data using SQLite
+- Create all required files:
+  server.js
+  package.json
+  database.js
+  public/index.html
+  public/admin.html
+  public/subagent.html
+  public/game.html
+  public/style.css
+  public/script.js
+
+Include installation instructions and run commands.
